@@ -1,6 +1,6 @@
 # Brief cho Codex: DNA giao diện MOBA và bản đồ mới
 
-Repo: `D:/Repositories/starci-league` (React + Vite + PixiJS, client ở `packages/client`).
+Repo: `D:/Repositories/starci-league-2` (React + Vite + PixiJS, client ở `packages/client`).
 Thầy (chủ dự án) đã duyệt hướng này ngày 2026-11-03, sửa lại cùng ngày.
 
 ## Đã chốt

@@ -1,6 +1,6 @@
 # Brief cho Codex: mockup UX/UI sảnh đấu và toàn bộ UX trong trận
 
-Repo: `D:/Repositories/starci-league`. Thầy yêu cầu ngày 2026-11-04: vẽ mockup nguyên trang cho sảnh đấu và mọi UX/UI
+Repo: `D:/Repositories/starci-league-2`. Thầy yêu cầu ngày 2026-11-04: vẽ mockup nguyên trang cho sảnh đấu và mọi UX/UI
 trong trận. Cách làm giống lần trước (thầy đã duyệt): Codex imagegen **mockup nguyên trang**, Claude bóc thành trang game
 và dựng UI bằng code trong Cocos.
 

@@ -1,6 +1,6 @@
 # Brief cho Codex: xuất các mảnh tranh để dựng trang Cocos từ mockup
 
-Repo: `D:/Repositories/starci-league`. Thầy đã duyệt 3 mockup ở `docs/mockups/cocos/` (`auth.png`, `decks.png`,
+Repo: `D:/Repositories/starci-league-2`. Thầy đã duyệt 3 mockup ở `docs/mockups/cocos/` (`auth.png`, `decks.png`,
 `builder.png`) và `card-anatomy.png` ngày 2026-11-03. Claude đang dựng lại các trang bằng code trong Cocos (khung, chữ,
 nút vẽ bằng code). Cần các mảnh **tranh** khớp đúng mockup, nét, không chữ, để gắn vào.
 

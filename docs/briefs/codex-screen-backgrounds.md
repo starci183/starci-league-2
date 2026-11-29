@@ -1,6 +1,6 @@
 # Brief cho Codex: thiết kế UX/UI từng màn ngoài trận (client Cocos)
 
-Repo: `D:/Repositories/starci-league`. Client Cocos ở `cocos/` (Creator 3.8.8). Thầy yêu cầu ngày 2026-11-03:
+Repo: `D:/Repositories/starci-league-2`. Client Cocos ở `cocos/` (Creator 3.8.8). Thầy yêu cầu ngày 2026-11-03:
 **vẽ UX/UI từng trang cho chuẩn, sáng tạo hết mức**. Bản đồ 10 ô (`map-v2/board.jpg`) **chỉ là nền sân đấu**, không
 dùng ngoài trận. Mọi màn ngoài trận dùng **chung một tranh nền** riêng (nền menu), còn bố cục UX/UI thì thiết kế riêng,
 kỹ cho từng màn.

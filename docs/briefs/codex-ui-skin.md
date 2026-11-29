@@ -1,6 +1,6 @@
 # Brief cho Codex: bộ skin UI vẽ sẵn (khung, nút, họa tiết) để ghép vào game Cocos
 
-Repo: `D:/Repositories/starci-league`. Thầy nhận xét ngày 2026-11-04: các khung, nút, viền, lá bài trong game đang do code
+Repo: `D:/Repositories/starci-league-2`. Thầy nhận xét ngày 2026-11-04: các khung, nút, viền, lá bài trong game đang do code
 tự vẽ nên phẳng, thiếu họa tiết và gờ viền so với mockup của Codex. Việc: **imagegen từng mảnh UI** đúng chất mockup,
 xuất PNG nền trong suốt dạng **9-slice**; Claude ghép vào Cocos (Sprite SLICED), chữ vẫn là chữ thật do code vẽ.
 

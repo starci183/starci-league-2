@@ -1,6 +1,6 @@
 # Quy ước chung cho các agent code client Cocos (đợt 2026-11-04)
 
-Repo: `D:/Repositories/starci-league`. Client Cocos Creator 3.8.8 ở `cocos/`, mã ở `cocos/assets/scripts/`.
+Repo: `D:/Repositories/starci-league-2`. Client Cocos Creator 3.8.8 ở `cocos/`, mã ở `cocos/assets/scripts/`.
 Lead (Claude) giao mỗi agent **một hoặc hai file riêng**; agent **chỉ được tạo / sửa đúng file của mình**. Lead tự nối
 các file vào màn trận.
 
@@ -34,7 +34,7 @@ thích tiếng Việt nói file làm gì và bóc từ mockup nào.
 ## Kiểm
 
 ```bash
-cd D:/Repositories/starci-league/cocos && npx -p typescript@5.8.3 tsc -p tsconfig.json --noEmit --skipLibCheck 2>&1 | grep -v ProgramData
+cd D:/Repositories/starci-league-2/cocos && npx -p typescript@5.8.3 tsc -p tsconfig.json --noEmit --skipLibCheck 2>&1 | grep -v ProgramData
 ```
 
 Không được còn lỗi trong file của mình. **Không** mở / tắt Cocos Creator, **không** commit, **không** sửa file khác.

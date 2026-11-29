@@ -1,6 +1,6 @@
 # Brief cho Codex: đồng bộ lá bài trong các mockup trận với lá bài đã duyệt
 
-Repo: `D:/Repositories/starci-league`. Thầy nhận xét ngày 2026-11-04: lá bài trong mockup trận (`docs/mockups/match/`)
+Repo: `D:/Repositories/starci-league-2`. Thầy nhận xét ngày 2026-11-04: lá bài trong mockup trận (`docs/mockups/match/`)
 xấu hơn lá ở sảnh / màn xếp bộ, phải **đồng bộ một kiểu lá bài** cho toàn game.
 
 ## Chuẩn lá bài (đã duyệt)
